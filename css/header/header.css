@@ -1,0 +1,8 @@
+﻿header {background:var(--navy);color:var(--white);position:sticky;top:0;z-index:10}
+.bar,#menu {display:flex;align-items:center;justify-content:space-between}
+.bar {height:var(--header);gap:16px}
+.bar img {width:clamp(146px,15vw,190px);height:auto}
+#menu {gap:clamp(16px,2vw,32px);font-size:15px;font-weight:500}
+#menu a:hover,footer a:hover {color:var(--light)}
+.bar .cta {margin:0;min-height:44px}
+.menu-toggle {display:none}

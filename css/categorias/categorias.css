@@ -1,0 +1,5 @@
+﻿#categorias article {overflow:hidden}
+#categorias img {width:100%;aspect-ratio:16/10;object-fit:cover}
+#categorias h3 {margin:22px 20px 12px}
+#categorias h3::after {content:"";display:block;margin-top:12px;background:var(--gold);width:38px;height:4px}
+#categorias article p {margin:0 20px 24px;color:var(--muted)}

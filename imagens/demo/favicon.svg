@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>AutoPeças Concept</title>
+<g fill="#F6BB00">
+  <path transform="rotate(0 50 50)" d="M39 14 43 1H57L61 14Z"/>
+  <path transform="rotate(45 50 50)" d="M39 14 43 1H57L61 14Z"/>
+  <path transform="rotate(90 50 50)" d="M39 14 43 1H57L61 14Z"/>
+  <path transform="rotate(135 50 50)" d="M39 14 43 1H57L61 14Z"/>
+  <path transform="rotate(180 50 50)" d="M39 14 43 1H57L61 14Z"/>
+  <path transform="rotate(225 50 50)" d="M39 14 43 1H57L61 14Z"/>
+  <path transform="rotate(270 50 50)" d="M39 14 43 1H57L61 14Z"/>
+  <path transform="rotate(315 50 50)" d="M39 14 43 1H57L61 14Z"/>
+  <circle cx="50" cy="50" r="40"/>
+</g>
+<circle cx="50" cy="50" r="30" fill="#0D2B4D"/>
+<path fill="white" fill-rule="evenodd" d="M24 69 44 28H56L76 69H62L59 61H41L38 69ZM45 51H55L50 39Z"/>
+
+</svg>

@@ -1,0 +1,20 @@
+﻿# Sistema e editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Arquivos locais
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+node_modules/
+
+# Apenas as ilustrações da demonstração
+/imagens/*
+!/imagens/demo/
+/imagens/demo/*
+!/imagens/demo/*.svg

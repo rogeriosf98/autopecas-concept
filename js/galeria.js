@@ -1,0 +1,1 @@
+﻿iniciarCarrossel(document.querySelector('#galeria'));

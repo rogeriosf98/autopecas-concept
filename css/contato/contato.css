@@ -1,0 +1,8 @@
+﻿#contato {background:var(--blue)}
+#contato h2,#contato p {color:var(--white)}
+#contato .cta {margin-top:22px}
+.float {position:fixed;bottom:20px;right:20px;width:56px;height:56px;padding:0;border-radius:50%;background:var(--wa);box-shadow:0 4px 15px #071b3433;z-index:5}
+.float svg {width:32px;height:32px}
+dialog {margin:auto;width:min(400px,90vw);padding:28px;text-align:center;line-height:1.6;border:0;border-radius:var(--radius);color:var(--navy)}
+dialog::backdrop {background:#071b3499}
+dialog button {margin-top:20px}

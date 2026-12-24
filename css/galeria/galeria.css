@@ -1,0 +1,6 @@
+﻿#galeria {--count:3;--gap:16px}
+#galeria .frame {margin-top:28px;padding-inline:54px}
+.viewport {overflow:hidden}
+#galeria .track {gap:var(--gap)}
+#galeria img {width:calc((100% + var(--gap)) / var(--count) - var(--gap));aspect-ratio:3/2;object-fit:contain;background:var(--bg);border-radius:var(--radius)}
+#galeria .controls {margin-top:10px}

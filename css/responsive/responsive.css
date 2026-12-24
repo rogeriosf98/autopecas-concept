@@ -1,0 +1,60 @@
+﻿@media(max-width:1080px){
+  :root {--header:68px}
+  .bar img {width:clamp(98px,34vw,176px);height:auto}
+  .menu-toggle {display:block;order:3;font-size:26px;width:44px;height:44px}
+  .bar .cta {margin-left:auto}
+  #menu {display:none;position:absolute;inset:100% 0 auto;background:var(--navy);padding:8px var(--edge) 20px;max-height:calc(100svh - var(--header));overflow:auto}
+  #menu.active,#menu a {display:block}
+  #menu a {padding:11px}
+  #comprar ol {display:flex;flex-wrap:wrap;justify-content:center;row-gap:48px}
+  #comprar ol::before {display:none}
+  #comprar li {width:calc(33.33% - 16px)}
+  .copy {padding-left:8%}
+  .grid {gap:16px}
+  #galeria {--count:2}
+}
+@media(max-width:860px){
+  #diferenciais {grid-template-columns:repeat(2,1fr);font-size:15px}
+  #categorias h3,#categorias article p {margin-inline:14px}
+  #avaliacoes article {padding:16px}
+  footer .grid {gap:18px}
+  #hero .frame {height:44vw}
+  .copy {padding-left:9%}
+  h1 {font-size:27px}
+}
+@media(max-width:700px){
+  .bar {gap:6px}
+  .bar .cta {padding:8px;font-size:14px}
+  .bar>a {min-width:0}
+  .menu-toggle {flex:none}
+  .cta {font-size:15px;padding:11px 14px}
+  .grid {grid-template-columns:1fr}
+  #hero {padding-block:12px 20px}
+  #hero .frame {height:auto;display:flex;flex-direction:column-reverse}
+  #hero .track {width:100%;height:min(65vw,310px)}
+  .copy {position:static;clip-path:none;padding:18px;align-items:center;text-align:center}
+  .copy strong {font-size:12px}
+  h1 {font-size:clamp(22px,5.6vw,28px);margin:6px auto}
+  .copy p {font-size:15px}
+  #hero .frame button {top:auto;bottom:min(32.5vw,155px);transform:translateY(50%)}
+  #hero .prev {left:6px}
+  #hero .next {right:6px}
+  #comprar li {width:calc(50% - 10px)}
+  #galeria {--count:1}
+  #galeria .frame {padding:0 36px}
+  #galeria .frame button {width:32px;height:36px;font-size:28px}
+  #galeria .dots button {width:22px}
+  #galeria img {aspect-ratio:1}
+  #contato {padding-inline:16px}
+  .float {right:14px;bottom:14px;width:52px;height:52px}
+  footer .grid {gap:24px}
+  footer p {padding:20px 64px 32px 16px}
+}
+@media(max-width:460px){
+  #comprar li {width:100%}
+  #diferenciais {font-size:14px;gap:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  html {scroll-behavior:auto}
+  .track {transition:none}
+}

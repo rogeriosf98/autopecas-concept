@@ -1,0 +1,8 @@
+﻿#comprar ol {grid-template-columns:repeat(5,1fr);margin-top:58px;list-style:none;position:relative;text-align:center}
+#comprar ol::before {content:"";position:absolute;inset:0 10% auto;border-top:2px dashed var(--gold)}
+#comprar li {position:relative;padding:0 12px 26px}
+#comprar b {display:grid;place-items:center;width:48px;height:48px;border-radius:50%;margin:-25px auto 18px;background:var(--navy);color:var(--light);font-size:21px}
+#comprar li svg {color:var(--navy);width:54px;height:54px;stroke-width:1.5}
+#comprar h3 {font-size:18px;margin:14px 0 10px}
+#comprar li p {font-size:15px;color:var(--muted)}
+#comprar strong {display:block;font-size:18px;margin:32px auto 16px}

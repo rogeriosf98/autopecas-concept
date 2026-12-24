@@ -1,0 +1,12 @@
+﻿#hero {padding-block:18px 24px}
+#hero .frame {background:var(--blue);border-radius:var(--radius);overflow:hidden;height:min(54svh,49vw,585px)}
+#hero .track {width:56%;height:100%;margin-left:auto}
+#hero img {width:100%;height:100%;object-fit:cover}
+.copy {position:absolute;inset:0 49% 0 0;background:var(--navy);clip-path:polygon(0 0,100% 0,87% 100%,0 100%);display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 9% 0 6%;color:var(--white)}
+.copy strong {color:var(--light);font-size:clamp(14px,1.4vw,20px);letter-spacing:.06em}
+h1 {font-size:clamp(30px,3.5vw,48px);font-weight:800;margin:14px 0}
+.copy p {font-size:clamp(16px,1.5vw,20px)}
+#hero .prev,#hero .next {background:var(--white);color:var(--navy);width:36px;height:36px}
+#hero .prev {left:12px}
+#hero .next {right:12px}
+#hero .frame button:hover {background:var(--gold)}

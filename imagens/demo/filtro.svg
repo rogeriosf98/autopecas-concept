@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+<title>filtro</title>
+<defs>
+  <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#d4e2ee"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#91aac2"/></linearGradient>
+  <linearGradient id="glass" x2=".35" y2="1"><stop stop-color="#42678b"/><stop offset="1" stop-color="#071b34"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c9dae8"/></pattern>
+</defs>
+<rect width="900" height="600" fill="#eef4f9"/>
+<rect width="900" height="600" fill="url(#grid)" opacity=".6"/>
+<path fill="#dce7f2" d="M0 0H240L37 600H0ZM900 600H660L863 0H900Z"/><circle cx="450" cy="300" r="251" fill="white" stroke="#b3c8db" stroke-width="3" stroke-dasharray="12 9"/><path d="M80 300h85m570 0h85" stroke="#f6bb00" stroke-width="12"/>
+<g fill="url(#metal)" stroke="#0d2b4d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(450 300) rotate(-18)"><rect x="-133" y="-167" width="266" height="347" rx="32" fill="#ffd34d"/><path d="M-112-146v300" stroke="#c88800" stroke-width="7"/><path d="M-96-146v300" stroke="#c88800" stroke-width="7"/><path d="M-80-146v300" stroke="#c88800" stroke-width="7"/><path d="M-64-146v300" stroke="#c88800" stroke-width="7"/><path d="M-48-146v300" stroke="#c88800" stroke-width="7"/><path d="M-32-146v300" stroke="#c88800" stroke-width="7"/><path d="M-16-146v300" stroke="#c88800" stroke-width="7"/><path d="M0-146v300" stroke="#c88800" stroke-width="7"/><path d="M16-146v300" stroke="#c88800" stroke-width="7"/><path d="M32-146v300" stroke="#c88800" stroke-width="7"/><path d="M48-146v300" stroke="#c88800" stroke-width="7"/><path d="M64-146v300" stroke="#c88800" stroke-width="7"/><path d="M80-146v300" stroke="#c88800" stroke-width="7"/><path d="M96-146v300" stroke="#c88800" stroke-width="7"/><path d="M112-146v300" stroke="#c88800" stroke-width="7"/><rect x="-141" y="143" width="282" height="45" rx="14" fill="#153e66"/><rect x="-141" y="-183" width="282" height="54" rx="14" fill="#153e66"/><ellipse cy="-174" rx="140" ry="43"/><ellipse cy="-174" rx="88" ry="24" fill="#071b34"/></g>
+</g>
+</svg>

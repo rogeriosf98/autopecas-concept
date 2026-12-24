@@ -1,0 +1,14 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+<title>pistao</title>
+<defs>
+  <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".42" stop-color="#d4e2ee"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#91aac2"/></linearGradient>
+  <linearGradient id="glass" x2=".35" y2="1"><stop stop-color="#42678b"/><stop offset="1" stop-color="#071b34"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#c9dae8"/></pattern>
+</defs>
+<rect width="900" height="600" fill="#eef4f9"/>
+<rect width="900" height="600" fill="url(#grid)" opacity=".6"/>
+<path fill="#dce7f2" d="M0 0H240L37 600H0ZM900 600H660L863 0H900Z"/><circle cx="450" cy="300" r="251" fill="white" stroke="#b3c8db" stroke-width="3" stroke-dasharray="12 9"/><path d="M80 300h85m570 0h85" stroke="#f6bb00" stroke-width="12"/>
+<g fill="url(#metal)" stroke="#0d2b4d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(450 300) rotate(-18)"><path d="M-44-75 -26 96A69 69 0 1 0 26 96L44-75Z"/><path d="M0-45V115" stroke-width="18"/><circle cy="159" r="40" fill="#153e66"/><rect x="-107" y="-209" width="214" height="174" rx="16"/><path d="M-104-177H104M-104-154H104" stroke-width="11"/><path d="M-104-130H104" stroke="#f6bb00" stroke-width="10"/><circle cy="-81" r="31" fill="#153e66"/><circle cy="-81" r="16"/></g>
+</g>
+</svg>
